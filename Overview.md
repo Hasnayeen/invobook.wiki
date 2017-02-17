@@ -31,20 +31,22 @@ A project is collection of interrelated task to achieve a certain goal. Admin ca
 ### Sub-section
 ***
 
-1. Task Board
-- A task board consist of several todo items that need to be complete.
-2. Discussion Board
+-Task Board
 
-A discussion board is a place for conversation on a single topic. It can be used for announcement, notice and proposal etc.
+  A task board consist of several todo items that need to be complete.
 
-3. Message Board
+-Discussion Board
 
-A message board is a group chat aimed for casual chat and quick conversation among teams member.
+  A discussion board is a place for conversation on a single topic. It can be used for announcement, notice and proposal etc.
 
-4. Schedule
+-Message Board
 
-Schedule is a place where user can see upcoming deadlines, milestones, meetings and other events.
+  A message board is a group chat aimed for casual chat and quick conversation among teams member.
 
-5. Files
+-Schedule
 
-All the docs and other files related to a team, project or office can be found in this section. Member of that section (office, team or project) can access the files.
+  Schedule is a place where user can see upcoming deadlines, milestones, meetings and other events.
+
+-Files
+
+  All the docs and other files related to a team, project or office can be found in this section. Member of that section (office, team or project) can access the files.

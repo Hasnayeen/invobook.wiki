@@ -32,9 +32,7 @@ A project is collection of interrelated task to achieve a certain goal. Admin ca
 ***
 
 1. Task Board
-
-A task board consist of several todo items that need to be complete.
-
+- A task board consist of several todo items that need to be complete.
 2. Discussion Board
 
 A discussion board is a place for conversation on a single topic. It can be used for announcement, notice and proposal etc.

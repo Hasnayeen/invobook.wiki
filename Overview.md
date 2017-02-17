@@ -18,15 +18,15 @@ Each section constitute of same sub section
 
 * Offices
 
-An office is an workplace where people works. By default a office named Headquarter is placed. An admin can add as many new office as needed. An office can have few specified users or all.
+  An office is an workplace where people works. By default a office named Headquarter is placed. An admin can add as many new office as needed. An office can have few specified users or all.
 
 * Teams
 
-A team is comprised of staff of an organization. Admin can add different types of team based on roles/responsibility. A team may comprise of all user or some.
+  A team is comprised of staff of an organization. Admin can add different types of team based on roles/responsibility. A team may comprise of all user or some.
 
 * Projects
 
-A project is collection of interrelated task to achieve a certain goal. Admin can create as many projects as needed. All user or few specified user may work in a project.
+  A project is collection of interrelated task to achieve a certain goal. Admin can create as many projects as needed. All user or few specified user may work in a project.
 
 ### Sub-section
 ***

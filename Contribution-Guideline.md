@@ -5,10 +5,12 @@
 [Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork. ]
 
 1. Clone the project to your local pc
+
 ``` bash
 $ git clone git@github.com:iluminar/goodwork.git
 ```
 for outside collaborator
+
 ``` bash
 $ git clone git@github.com:{yourusername}/goodwork.git
 ```

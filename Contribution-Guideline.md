@@ -1,25 +1,29 @@
-Git workflow
+# Git workflow
 
-First time setup
+## First time setup
 
 [Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork]
 1. Clone the project to your local pc
-$ git clone git@github.com:iluminar/goodwork.git
-for outside collaborator
-$ git clone git@github.com:{yourusername}/goodwork.git
+
+   $ git clone git@github.com:iluminar/goodwork.git for outside collaborator
+   $ git clone git@github.com:{yourusername}/goodwork.git
+
 2. Setup application
-$ git checkout dev
-$ git pull origin dev
-$ composer install
-$ cp .env.example .env
-$ php artisan key:generate
-$ npm install
-$ php artisan migrate --seed
+
+`$ git checkout dev`
+`$ git pull origin dev`
+`$ composer install`
+`$ cp .env.example .env`
+`$ php artisan key:generate`
+`$ npm install`
+`$ php artisan migrate --seed`
+
 N.B: If you get this error
-[Symfony\Component\Debug\Exception\FatalErrorException]
- Class 'Laravel\Dusk\DuskServiceProvider' not found"
+`[Symfony\Component\Debug\Exception\FatalErrorException]`
+ `Class 'Laravel\Dusk\DuskServiceProvider' not found"`
+
 run this command
-$ composer update
+`$ composer update`
 Regular workflow
 
 1. Create a branch for new issue (the branch name should be as “issue[number]”. E.g. – “issue7”):

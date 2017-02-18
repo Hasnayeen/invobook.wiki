@@ -2,7 +2,7 @@ Git workflow
 
 First time setup
 
-[Fork the repo if you are outside collaborator https://github.com/iluminar/goodwor...]
+[Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork]
 1. Clone the project to your local pc
 $ git clone git@github.com:iluminar/goodwork.git
 for outside collaborator
@@ -66,7 +66,7 @@ Replace jQuery onReady listener with plain JS; fixes #13
 Add issue number in final commit message when the task is complete
 Coding style
 
-Goodwork follows the [PSR-2](https://github.com/php-fig/fig-stan...) coding standard and the [PSR-4](https://github.com/php-fig/fig-stan...) autoloading standard.
+Goodwork follows the [PSR-2](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md) coding standard and the [PSR-4](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md) autoloading standard.
 
 Project workflow
 

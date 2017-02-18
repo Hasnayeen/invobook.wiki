@@ -4,7 +4,7 @@
 ### First time setup
 [Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork. ]
 
-1. Clone the project to your local pc
+1 Clone the project to your local pc
 
 ``` bash
 $ git clone git@github.com:iluminar/goodwork.git
@@ -15,14 +15,14 @@ for outside collaborator
 $ git clone git@github.com:{yourusername}/goodwork.git
 ```
 
-2. Configure remotes:
+2 Configure remotes:
 
 ``` bash
 $ cd goodwork
 $ git remote add origin git@github.com:iluminar/goodwork.git
 ```
 
-3. Setup application
+3 Setup application
 
 ``` bash
 $ git checkout dev
@@ -45,61 +45,61 @@ $ composer update
 ```
 
 ### Regular workflow
-1. Create a branch for new issue (the branch name should be as “issue[number]”. E.g. – “issue7”):
+1 Create a branch for new issue (the branch name should be as “issue[number]”. E.g. – “issue7”):
 ``` bash
 $ git checkout -b issue[number]
 ```
 
-2. Develop on issue[number] branch, but Do not merge the upstream master with your development branch!!
-3. Run test to ensure all tests are passed before commiting
-4. Commit changes to issue[number] branch:
+2 Develop on issue[number] branch, but Do not merge the upstream master with your development branch!!
+3 Run test to ensure all tests are passed before commiting
+4 Commit changes to issue[number] branch:
 ``` bash
 $ git add .
 $ git commit -m "commit message"
 ```
 
-5. Push branch to Github:
+5 Push branch to Github:
 ``` bash
 $ git push origin issue[number]
 ```
 
-6. Repeat steps 2-5 till development is complete.
-7. Fetch upstream changes that were done by other contributors:
+6 Repeat steps 2-5 till development is complete.
+7 Fetch upstream changes that were done by other contributors:
 ``` bash
 $ git fetch origin
 ```
 
-8. Update local `dev` branch:
+8 Update local `dev` branch:
 ``` bash
 $ git checkout dev
 $ git pull origin dev
 ```
 
-9. Rebase issue[number] branch on top of the upstream `dev`:
+9 Rebase issue[number] branch on top of the upstream `dev`:
 ``` bash
 $ git checkout issue[number]
 $ git rebase dev
 ```
 
-10. In the process of the rebase, it may discover conflicts. In that case it will stop and allow you to fix the conflicts. After fixing conflicts,run all test to ensure nothing breaks and then just run:
+10 In the process of the rebase, it may discover conflicts. In that case it will stop and allow you to fix the conflicts. After fixing conflicts,run all test to ensure nothing breaks and then just run:
 ``` bash
 $ git add .
 $ git rebase --continue
 ```
 
-11. Push branch to GitHub (force changes to your issue branch, it is not a common branch). Rebasing means recreation of commits, so noway to push without force. NEVER force to common branch.:
+11 Push branch to GitHub (force changes to your issue branch, it is not a common branch). Rebasing means recreation of commits, so noway to push without force. NEVER force to common branch.:
 ``` bash
 $ git push origin issue[number] --force
 ```
 
-12. Send a Pull Request.
+12 Send a Pull Request.
 Attention: Please, recheck that in your pull request you send only your changes, and no other changes!!
 Check it by command:
 ``` bash
 $ git diff issue[number] upstream/dev
 ```
 
-13. Remove issue branch after successful pull request:
+13 Remove issue branch after successful pull request:
 ``` bash
 $ git branch -D issue[number]
 $ git push origin :issue[number]

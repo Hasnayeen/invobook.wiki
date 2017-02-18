@@ -16,12 +16,14 @@ $ git clone git@github.com:{yourusername}/goodwork.git
 ```
 
 2. Configure remotes:
+
 ``` bash
 $ cd goodwork
 $ git remote add origin git@github.com:iluminar/goodwork.git
 ```
 
 3. Setup application
+
 ``` bash
 $ git checkout dev
 $ git pull origin dev

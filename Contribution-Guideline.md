@@ -59,43 +59,37 @@ $ git checkout -b issue[number]
 $ git add .
 $ git commit -m "commit message"
 ```
+keep commiting until all work has been done.
 
-5 Push branch to Github:
-``` bash
-$ git push origin issue[number]
-```
-
-6 Repeat steps 2-5 till development is complete.
-
-7 Fetch upstream changes that were done by other contributors:
+5 Fetch upstream changes that were done by other contributors:
 ``` bash
 $ git fetch origin
 ```
 
-8 Update local `dev` branch:
+6 Update local `dev` branch:
 ``` bash
 $ git checkout dev
 $ git pull origin dev
 ```
 
-9 Rebase issue[number] branch on top of the upstream `dev`:
+7 Rebase issue[number] branch on top of the upstream `dev`:
 ``` bash
 $ git checkout issue[number]
 $ git rebase dev
 ```
 
-10 In the process of the rebase, it may discover conflicts. In that case it will stop and allow you to fix the conflicts. After fixing conflicts,run all test to ensure nothing breaks and then just run:
+8 In the process of the rebase, it may discover conflicts. In that case it will stop and allow you to fix the conflicts. After fixing conflicts,run all test to ensure nothing breaks and then just run:
 ``` bash
 $ git add .
 $ git rebase --continue
 ```
 
-11 Push branch to GitHub (force changes to your issue branch, it is not a common branch). Rebasing means recreation of commits, so noway to push without force. NEVER force to common branch.:
+9 Push branch to GitHub (force changes to your issue branch, it is not a common branch). Rebasing means recreation of commits, so noway to push without force. NEVER force to common branch.:
 ``` bash
 $ git push origin issue[number] --force
 ```
 
-12 Send a Pull Request.
+10 Send a Pull Request.
 
 Attention: Please, recheck that in your pull request you send only your changes, and no other changes!!
 Check it by command:
@@ -103,7 +97,7 @@ Check it by command:
 $ git diff issue[number] upstream/dev
 ```
 
-13 Remove issue branch after successful pull request:
+11 Remove issue branch after successful pull request:
 ``` bash
 $ git branch -D issue[number]
 $ git push origin :issue[number]

@@ -66,6 +66,7 @@ $ git push origin issue[number]
 ```
 
 6 Repeat steps 2-5 till development is complete.
+
 7 Fetch upstream changes that were done by other contributors:
 ``` bash
 $ git fetch origin

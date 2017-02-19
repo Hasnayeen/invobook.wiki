@@ -96,6 +96,7 @@ $ git push origin issue[number] --force
 ```
 
 12 Send a Pull Request.
+
 Attention: Please, recheck that in your pull request you send only your changes, and no other changes!!
 Check it by command:
 ``` bash

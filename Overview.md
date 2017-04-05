@@ -1,7 +1,7 @@
 #### Overview
 GOODWORK have three major section 
 
-- [Offices](https://github.com/iluminar/goodwork/wiki/Overview#Offices)
+- [Offices](#Offices)
 - Teams
 - Projects
 
@@ -16,7 +16,7 @@ Each section constitute of same sub section
 ### Section
 ***
 
-* [Offices](https://github.com/iluminar/goodwork/wiki/Overview#Offices)
+* Offices
 
   An office is an workplace where people works. By default a office named Headquarter is placed. An admin can add as many new office as needed. An office can have few specified users or all.
 

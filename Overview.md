@@ -1,7 +1,7 @@
 #### Overview
 GOODWORK have three major section 
 
-- [Offices](#Offices)
+- [Offices](#offices)
 - Teams
 - Projects
 

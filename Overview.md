@@ -14,7 +14,6 @@ Each section constitute of same sub section
 - [Files](#files)
 
 ## Section
-***
 
 ### Offices
 
@@ -29,7 +28,6 @@ Each section constitute of same sub section
   A project is collection of interrelated task to achieve a certain goal. Admin can create as many projects as needed. All user or few specified user may work in a project.
 
 ## Sub-section
-***
 
 ### Task Board
 

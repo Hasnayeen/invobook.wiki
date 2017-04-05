@@ -1,5 +1,5 @@
 #### Overview
-GOODWORK have three major section [Offices](Overview#offices)
+GOODWORK have three major section [Offices](#offices)
 
 - [Offices](Overview#offices)
 - Teams

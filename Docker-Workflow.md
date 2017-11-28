@@ -27,6 +27,13 @@ cp .env.example .env
 ./cmd up
 ```
 
+Generate a app key
+
+```
+./cmd art key:generate
+```
+
+
 Visit `localhost:port` in your browser to visit the app
 > replace port with your `APP_PORT` variable
 
@@ -43,3 +50,41 @@ After first time whenever you want to start the server (if it is stopped) run be
 ./cmd stop
 ```
 
+
+***
+
+* To run a artisan command
+
+```
+./cmd art "your command"
+```
+
+* To run a composer command
+
+```
+./cmd composer "your command"
+```
+
+* To run a phpunit command
+
+```
+./cmd test "your command"
+```
+
+* To run a npm command
+
+```
+./cmd npm "your command"
+```
+
+* To run a yarn command
+
+```
+./cmd yarn "your command"
+```
+
+* To run a mysql command
+
+```
+./cmd mysql "your command"
+```

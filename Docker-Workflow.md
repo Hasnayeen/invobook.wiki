@@ -1,3 +1,5 @@
+# Setup
+
 1. Clone the repository
 
 ```
@@ -52,6 +54,8 @@ After first time whenever you want to start the server (if it is stopped) run be
 
 
 ***
+# Shortcuts for running command
+
 
 * To run a artisan command
 

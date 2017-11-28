@@ -27,6 +27,9 @@ cp .env.example .env
 ./cmd up
 ```
 
+Visit `localhost:port` in your browser to visit the app
+> replace port with your `APP_PORT` variable
+
 After first time whenever you want to start the server (if it is stopped) run below command
 
 ```

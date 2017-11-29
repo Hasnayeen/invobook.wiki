@@ -40,7 +40,7 @@ cp .env.example .env
 5. Run below command to start app server for the first time
 
 ```
-./cmd up
+./cmd up -d
 ```
 
 Generate a app key

@@ -111,3 +111,47 @@ After first time whenever you want to start the server (if it is stopped) run be
 ```
 ./cmd mysql "your command"
 ```
+
+# Setup usual way
+
+[Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork. ]
+
+1 Clone the project to your local pc
+
+``` bash
+$ git clone git@github.com:iluminar/goodwork.git
+```
+for outside collaborator
+
+``` bash
+$ git clone git@github.com:{yourusername}/goodwork.git
+```
+
+2 Configure remotes:
+
+``` bash
+$ cd goodwork
+$ git remote add origin git@github.com:iluminar/goodwork.git
+```
+
+3 Setup application
+
+``` bash
+$ git checkout dev
+$ git pull origin dev
+$ composer install
+$ cp .env.example .env
+$ php artisan key:generate
+$ npm install
+```
+
+N.B: If you get this error
+```
+[Symfony\Component\Debug\Exception\FatalErrorException]
+Class 'Laravel\Dusk\DuskServiceProvider' not found"
+```
+
+run this command
+``` bash
+$ composer update
+```

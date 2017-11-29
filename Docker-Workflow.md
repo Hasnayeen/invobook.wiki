@@ -15,13 +15,21 @@ cp .env.example .env
 3. Add below variables
 
 `APP_PORT=` (whatever port you want to run the app)
+
 `DB_HOST=db`
+
 `DB_DATABASE=` (Add value as you wish)
+
 `DB_USERNAME=` (^)
+
 `DB_PASSWORD=` (^)
+
 `DB_ROOT_PASSWORD=` (^)
+
 `REDIS_HOST=redis`
+
 `TRAVIS=false`
+
 
 4. Run below command to start app server for the first time
 

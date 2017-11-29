@@ -59,8 +59,13 @@ After first time whenever you want to start the server (if it is stopped) run be
 ./cmd start
 ```
 
+6. Migrate db & seed
 
-6. To stop the app server
+```
+./cmd art migrate --seed
+```
+
+7. To stop the app server
 
 ```
 ./cmd stop

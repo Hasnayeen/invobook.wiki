@@ -1,4 +1,4 @@
-# Setup
+# Setup using Docker
 
 1. Clone the repository
 
@@ -112,7 +112,8 @@ After first time whenever you want to start the server (if it is stopped) run be
 ./cmd mysql "your command"
 ```
 
-# Setup usual way
+
+# Setup usual way (if you're not using docker)
 
 [Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork. ]
 

@@ -31,8 +31,13 @@ cp .env.example .env
 
 `TRAVIS=false`
 
+4. Install laravel dependencies
 
-4. Run below command to start app server for the first time
+```
+./cmd composer install
+```
+
+5. Run below command to start app server for the first time
 
 ```
 ./cmd up
@@ -55,7 +60,7 @@ After first time whenever you want to start the server (if it is stopped) run be
 ```
 
 
-5. To stop the app server
+6. To stop the app server
 
 ```
 ./cmd stop

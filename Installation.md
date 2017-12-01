@@ -61,6 +61,11 @@ cp .env.example .env
 ./cmd art migrate --seed
 ```
 
+
+```
+./cmd npm install
+```
+
 Visit `localhost:port` in your browser to visit the app
 > replace port with your `APP_PORT` variable
 

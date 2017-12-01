@@ -17,19 +17,19 @@ cp .env.example .env
 
 `APP_PORT=` (whatever port you want to run the app)
 
-`DB_HOST=db`
+`DB_HOST=db` (This should be `db`)
 
 `DB_DATABASE=` (Add value as you wish)
 
-`DB_USERNAME=` (^)
+`DB_USERNAME=` (Add value as you wish)
 
-`DB_PASSWORD=` (^)
+`DB_PASSWORD=` (Add value as you wish)
 
-`DB_ROOT_PASSWORD=` (^)
+`DB_ROOT_PASSWORD=` (Add value as you wish)
 
-`REDIS_HOST=redis`
+`REDIS_HOST=redis` (This should be `redis`)
 
-`TRAVIS=false`
+`TRAVIS=false` (This should be `false`)
 
 4. Build php image
 

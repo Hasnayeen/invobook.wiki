@@ -70,7 +70,7 @@ Visit `localhost:port` in your browser to visit the app
 ./cmd stop
 ```
 
-P.S: After first time whenever you want to start the server (if it is stopped) run below command
+P.S: Once application is setup, whenever you want to start the server (if it is stopped) run below command
 
 ```
 ./cmd start

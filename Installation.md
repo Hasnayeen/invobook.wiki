@@ -13,11 +13,11 @@ cd goodwork
 cp .env.example .env
 ```
 
-3. Add below variables
+3. Add value to below environment variables
 
 `APP_PORT=` (whatever port you want to run the app)
 
-`DB_HOST=db` (This should be `db`)
+`DB_HOST=db` (Value should be `db`)
 
 `DB_DATABASE=` (Add value as you wish)
 
@@ -27,9 +27,9 @@ cp .env.example .env
 
 `DB_ROOT_PASSWORD=` (Add value as you wish)
 
-`REDIS_HOST=redis` (This should be `redis`)
+`REDIS_HOST=redis` (Value should be `redis`)
 
-`TRAVIS=false` (This should be `false`)
+`TRAVIS=false` (Value should be `false`)
 
 4. Build php image
 

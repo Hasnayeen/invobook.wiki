@@ -31,19 +31,27 @@ cp .env.example .env
 
 `TRAVIS=false`
 
-4. Install laravel dependencies
-
-```
-./cmd composer install
-```
-
-5. Run below command to start app server for the first time
+4. Run below command to start app server for the first time
 
 ```
 ./cmd up -d
 ```
 
-Generate a app key
+P.S: After first time whenever you want to start the server (if it is stopped) run below command
+
+```
+./cmd start
+```
+
+
+5. Install laravel dependencies
+
+```
+./cmd composer install
+```
+
+
+6. Generate a app key
 
 ```
 ./cmd art key:generate
@@ -53,19 +61,13 @@ Generate a app key
 Visit `localhost:port` in your browser to visit the app
 > replace port with your `APP_PORT` variable
 
-After first time whenever you want to start the server (if it is stopped) run below command
-
-```
-./cmd start
-```
-
-6. Migrate db & seed
+7. Migrate db & seed
 
 ```
 ./cmd art migrate --seed
 ```
 
-7. To stop the app server
+8. To stop the app server
 
 ```
 ./cmd stop

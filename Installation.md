@@ -49,12 +49,6 @@ cp .env.example .env
 ./cmd up -d
 ```
 
-P.S: After first time whenever you want to start the server (if it is stopped) run below command
-
-```
-./cmd start
-```
-
 6. Generate a app key
 
 ```
@@ -74,6 +68,12 @@ Visit `localhost:port` in your browser to visit the app
 
 ```
 ./cmd stop
+```
+
+P.S: After first time whenever you want to start the server (if it is stopped) run below command
+
+```
+./cmd start
 ```
 
 

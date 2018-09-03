@@ -1,4 +1,34 @@
-# Setup using Docker
+# Setup using single file installer
+
+> Docker & Docker Compose must be installed
+
+1. Clone the repository
+
+```
+git clone git@github.com:iluminar/goodwork.git
+cd goodwork
+```
+
+2. Copy `.env` from `.env.example`
+
+```
+cp .env.example .env
+```
+
+3. Define environment variable
+
+Set app port, db credentials and mail driver credentials in `.env` file
+
+4. Run the installer
+
+```bash
+sudo chmod +x install.sh
+./install.sh
+```
+
+# Setup using Docker manually
+
+> Docker & Docker Compose must be installed
 
 1. Clone the repository
 

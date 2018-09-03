@@ -26,6 +26,8 @@ sudo chmod +x install.sh
 ./install.sh
 ```
 
+> To stop server: `./cmd stop` & to start server `./cmd start`
+
 # Setup using Docker manually
 
 > Docker & Docker Compose must be installed

@@ -28,6 +28,11 @@ sudo chmod +x install.sh
 
 > To stop server: `./cmd stop` & to start server `./cmd start`
 
+
+
+
+***
+
 # Setup using Docker manually
 
 > Docker & Docker Compose must be installed
@@ -155,6 +160,10 @@ P.S: Once application is setup, whenever you want to start the server (if it is 
 ```
 
 
+
+
+***
+
 # Setup usual way (if you're not using docker)
 
 [Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork. ]
@@ -186,15 +195,4 @@ $ composer install
 $ cp .env.example .env
 $ php artisan key:generate
 $ npm install
-```
-
-N.B: If you get this error
-```
-[Symfony\Component\Debug\Exception\FatalErrorException]
-Class 'Laravel\Dusk\DuskServiceProvider' not found"
-```
-
-run this command
-``` bash
-$ composer update
 ```

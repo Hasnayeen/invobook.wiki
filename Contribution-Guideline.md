@@ -132,3 +132,23 @@ Goodwork follows the [PSR-2](https://github.com/php-fig/fig-standards/blob/maste
 * When someone test a task other than the original contributor after task is complete it should be placed in `In Review`
 * When a task is reviewed by a peer the task should be placed in `Done` column
 * Only one member should work in a single task
+
+## Changelog
+
+Every changes in source file should be recorded in `CHANGELOG.md` file.
+Format of the record should be like below
+
+```md
+## Version no. (Release date)
+
+## Change
+- Message [Issue no](Issue url)
+```
+
+Types of changes
+* `Added` for new features.
+* `Changed` for changes in existing functionality.
+* `Deprecated` for soon-to-be removed features.
+* `Removed` for now removed features.
+* `Fixed` for any bug fixes.
+* `Security` in case of vulnerabilities.

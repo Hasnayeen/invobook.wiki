@@ -17,12 +17,19 @@ cp .env.example .env
 
 3. Define environment variable
 
-Set app port, db credentials and mail driver credentials in `.env` file
+Set app port, db credentials and mail driver credentials in `.env` file. Also provide `SSL_CERT_DOMAIN`(your domain) and `SSL_CERT_DIR`(directory of your ssl certificates file) values for ssl setup.(Not needed for local development)
 
 4. Run the installer
 
 ```bash
 sudo chmod +x install.sh
+./install.sh
+```
+
+For local development
+
+```bash
+sudo chmod +x install.sh local
 ./install.sh
 ```
 

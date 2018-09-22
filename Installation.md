@@ -36,6 +36,12 @@ sudo chmod +x install.sh
 > To stop server: `./cmd stop` & to start server `./cmd start`
 
 
+Login Credentials for Admin User
+`email: admin@example.com`
+`password: secret`
+
+Change the credentials from user account page after login
+
 
 
 ***

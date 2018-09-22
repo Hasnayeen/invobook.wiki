@@ -29,8 +29,8 @@ sudo chmod +x install.sh
 For local development
 
 ```bash
-sudo chmod +x install.sh local
-./install.sh
+sudo chmod +x install.sh
+./install.sh local
 ```
 
 > To stop server: `./cmd stop` & to start server `./cmd start`

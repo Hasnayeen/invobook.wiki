@@ -49,7 +49,9 @@ Login Credentials for Admin User
 `email: admin@example.com`
 `password: secret`
 
-#### Install Manualy
+[Useful Commands](https://github.com/iluminar/goodwork/wiki/Installation#shortcuts-for-running-command)
+
+#### Install Manually
 
 ``` bash
 $ git checkout dev

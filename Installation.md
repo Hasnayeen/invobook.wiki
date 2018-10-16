@@ -46,6 +46,8 @@ Change the credentials from user account page after login
 
 ***
 
+
+
 # Setup using Docker manually
 
 > Docker & Docker Compose must be installed
@@ -176,6 +178,8 @@ P.S: Once application is setup, whenever you want to start the server (if it is 
 
 
 ***
+
+
 
 # Setup usual way (if you're not using docker)
 

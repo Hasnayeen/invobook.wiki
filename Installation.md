@@ -1,3 +1,10 @@
+* [Setup using single file installer](https://github.com/iluminar/goodwork/wiki/Installation#setup-using-single-file-installer)
+* [Setup using Docker manually](https://github.com/iluminar/goodwork/wiki/Installation#setup-using-docker-manually)
+* [Shortcuts for running command in Docker](https://github.com/iluminar/goodwork/wiki/Installation#shortcuts-for-running-command)
+* [Setup usual way (if you're not using docker)](https://github.com/iluminar/goodwork/wiki/Installation#setup-usual-way-if-youre-not-using-docker)
+
+
+
 # Setup using single file installer
 
 > Docker & Docker Compose must be installed

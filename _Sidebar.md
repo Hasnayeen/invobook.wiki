@@ -4,9 +4,9 @@
 * [How it works](https://github.com/iluminar/goodwork/wiki#how-it-works)
 
 ### [Contribution Guideline](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline)
+* [Contribution prerequisites](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#contribution-prerequisites)
 * [Git workflow](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#git-workflow)
 * [Coding style](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#coding-style)
-* [Project workflow](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#project-workflow)
 * [Changelog](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#changelog)
 
 ### [Installation](https://github.com/iluminar/goodwork/wiki/Installation)

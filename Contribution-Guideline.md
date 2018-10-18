@@ -1,4 +1,12 @@
 # Contribution Guideline
+
+## Contribution workflow
+* When you start on a task please mention that on issue
+* Always base of your branch from latest `dev` branch
+* Write tests for your code
+* Always include issue number with a hash on your commit (e.g `#43`)
+* Follow the coding style
+
 ## Git workflow
 
 ### First time setup
@@ -143,16 +151,6 @@ Or like this
 
 ## Coding style
 Goodwork follows the [PSR-2](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md) coding standard and the [PSR-4](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md) autoloading standard and StandardJS style for Javascript file [StandardJS](https://standardjs.com/rules.html).
-
-## Project workflow
-* All the task will be created as a issue with appropriate label and milestone
-* All the task will also be available in project board of the repository
-* By default all task will be at `Ideas` column
-* You can self-assign yourself to a task or task can be assigned to you
-* When a member start a task, the card should be moved to `In Progress` column
-* When someone test a task other than the original contributor after task is complete it should be placed in `In Review`
-* When a task is reviewed by a peer the task should be placed in `Done` column
-* Only one member should work in a single task
 
 ## Changelog
 

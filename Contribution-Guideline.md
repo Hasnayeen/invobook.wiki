@@ -1,11 +1,11 @@
 # Contribution Guideline
 
-## Contribution workflow
+## Contribution prerequisites
 * When you start on a task please mention that on issue
 * Always base of your branch from latest `dev` branch
 * Write tests for your code
 * Always include issue number with a hash on your commit (e.g `#43`)
-* Follow the coding style
+* Follow the coding style [Code Style](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#coding-style)
 
 ## Git workflow
 

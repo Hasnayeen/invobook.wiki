@@ -4,8 +4,9 @@
 * When you start on a task please mention that on issue
 * Always base of your branch from latest `dev` branch
 * Write tests for your code
-* Always include issue number with a hash on your commit (e.g `#43`)
+* Always include issue number with a hash on your commit and pull request (e.g `#43`)
 * Follow the coding style [Code Style](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#coding-style)
+> [Minimum Viable Pull Request](https://dev.to/jmfayard/the-minimum-viable-pull-request-5e7p)
 
 ## Git workflow
 

@@ -221,14 +221,7 @@ $ php artisan key:generate
 $ npm install
 ```
 
-4 Run Laravel Echo Server
-
-``` bash
-$ npm install -g laravel-echo-server
-$ laravel-echo-server start
-```
-
-5 Run Redis server
+4 Run Redis server
 
 ``` bash
 // install redis on your machine
@@ -238,6 +231,13 @@ $ cd redis-stable
 $ make
 // run redis server
 $ redis-server
+```
+
+5 Run Laravel Echo Server
+
+``` bash
+$ npm install -g laravel-echo-server
+$ laravel-echo-server start
 ```
 
 6 Run Queue worker

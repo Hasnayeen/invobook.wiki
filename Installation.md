@@ -221,7 +221,7 @@ $ php artisan key:generate
 $ npm install
 ```
 
-4 Run `laravel-echo-server`
+4 Run Laravel Echo Server
 
 ``` bash
 $ npm install -g laravel-echo-server

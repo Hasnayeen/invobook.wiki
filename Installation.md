@@ -220,3 +220,28 @@ $ cp .env.example .env
 $ php artisan key:generate
 $ npm install
 ```
+
+4 Run `laravel-echo-server`
+
+``` bash
+$ npm install -g laravel-echo-server
+$ laravel-echo-server start
+```
+
+5 Run Redis server
+
+``` bash
+// install redis on your machine
+$ wget http://download.redis.io/redis-stable.tar.gz
+$ tar xvzf redis-stable.tar.gz
+$ cd redis-stable
+$ make
+// run redis server
+$ redis-server
+```
+
+6 Run Queue worker
+
+``` bash
+$ php artisan queue:work redis --sleep=1 --tries=1
+```

@@ -213,8 +213,8 @@ $ git remote add origin git@github.com:iluminar/goodwork.git
 3 Setup application
 
 ``` bash
-$ git checkout dev
-$ git pull origin dev
+$ git checkout master # use dev branch for local development
+$ git pull origin master # use dev branch for local development
 $ composer install
 $ cp .env.example .env
 $ php artisan key:generate

@@ -52,6 +52,12 @@ Task Distribution - Assigning task to contributors
 
 Start of cycle
 
+Cycle length: 4 weeks
+
+ - Active Period: 1st 3 weeks (active development)
+
+ - Cooldown Period: Last week (Fixing bugs,polishing code and other minor tweaks)
+
 ### 10. Writing code
 
 Writing code according to task requirements

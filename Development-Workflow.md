@@ -24,9 +24,12 @@ Comments and discussion on the feature by the members, feasibility, impact, requ
  
 ### 5. Decision on the feature
 
-Deciding whether to implement the feature, 
+Deciding whether to implement the feature,
+
  a. Approve: will be implemented in next immediate cycle
+
  b. delay: maybe later
+
  c. reject: not needed
 
 ### 6. Breakdown into tasks
@@ -40,7 +43,9 @@ Write down all the test for the feature (only test name, not actual code)
 ### 8. Budgeting (Cycle plan)
 
 Allocated time - sum of available development time by contributors (committed time divided by 2)
+
 Selecting feature tasks - All the possible feature task according to time and importance
+
 Task Distribution - Assigning task to contributors
 
 ### 9. Cycle initiation

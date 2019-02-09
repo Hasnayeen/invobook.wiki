@@ -8,6 +8,7 @@
 * [Git workflow](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#git-workflow)
 * [Coding style](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#coding-style)
 * [Changelog](https://github.com/iluminar/goodwork/wiki/Contribution-Guideline#changelog)
+* [Development Workflow](https://github.com/iluminar/goodwork/wiki/Development-Workflow)
 
 ### [Installation](https://github.com/iluminar/goodwork/wiki/Installation)
 * [Setup using single file installer](https://github.com/iluminar/goodwork/wiki/Installation#setup-using-single-file-installer)

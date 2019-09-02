@@ -35,6 +35,7 @@ sudo chmod +x echo-server.sh
 sudo chmod +x install.sh
 ```
 
+Then run installer file
 For production environment
 
 ```bash

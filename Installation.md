@@ -28,17 +28,22 @@ Set app port, db credentials and mail driver credentials in `.env` file. Also pr
 
 4. Run the installer
 
+Set permission
+
 ```bash
 sudo chmod +x echo-server.sh
 sudo chmod +x install.sh
+```
+
+For production environment
+
+```bash
 ./install.sh
 ```
 
 For local development
 
 ```bash
-sudo chmod +x echo-server.sh
-sudo chmod +x install.sh
 ./install.sh local
 ```
 

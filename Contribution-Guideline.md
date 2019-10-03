@@ -11,13 +11,10 @@
 ## Git workflow
 
 ### First time setup
-[Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork. ]
 
-1. Clone the project to your local pc
-``` bash
-$ git clone git@github.com:iluminar/goodwork.git
-```
-for outside collaborator
+1. Fork and clone the repo
+
+First fork the repo from github and then clone on to your machine
 ``` bash
 $ git clone git@github.com:{yourusername}/goodwork.git
 ```

@@ -16,13 +16,13 @@
 
 First fork the repo from github and then clone on to your machine
 ``` bash
-$ git clone git@github.com:{yourusername}/goodwork.git
+$ git clone git@github.com:{your_user_name}/goodwork.git
 ```
 
 2. Configure remotes:
 ``` bash
 $ cd goodwork
-$ git remote add origin git@github.com:iluminar/goodwork.git
+$ git remote add origin git@github.com:{your_user_name}/goodwork.git
 ```
 
 3. Setup application

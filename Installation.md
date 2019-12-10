@@ -31,7 +31,7 @@ Set app port, db credentials and mail driver credentials in `.env` file. Also pr
 Set permission
 
 ```bash
-sudo chmod +x echo-server.sh
+sudo chmod +x docker/echo-server.sh
 sudo chmod +x install.sh
 ```
 

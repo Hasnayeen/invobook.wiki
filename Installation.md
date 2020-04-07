@@ -12,10 +12,11 @@
 1. Clone the repository
 
 ```
-\\ using ssh
+// using ssh
 git clone git@github.com:iluminar/goodwork.git
-\\ or you can use https
+// or you can use https
 git clone https://github.com/iluminar/goodwork.git
+
 cd goodwork
 ```
 
@@ -72,7 +73,11 @@ Change the credentials from user account page after login
 1. Clone the repository
 
 ```
+// using ssh
 git clone git@github.com:iluminar/goodwork.git
+// or you can use https
+git clone https://github.com/iluminar/goodwork.git
+
 cd goodwork
 ```
 
@@ -205,7 +210,10 @@ P.S: Once application is setup, whenever you want to start the server (if it is 
 1 Clone the project to your local pc
 
 ``` bash
-$ git clone git@github.com:iluminar/goodwork.git
+// using ssh
+git clone git@github.com:iluminar/goodwork.git
+// or you can use https
+git clone https://github.com/iluminar/goodwork.git
 ```
 for outside collaborator
 

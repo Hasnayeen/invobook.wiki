@@ -12,7 +12,10 @@
 1. Clone the repository
 
 ```
+\\ using ssh
 git clone git@github.com:iluminar/goodwork.git
+\\ or you can use https
+git clone https://github.com/iluminar/goodwork.git
 cd goodwork
 ```
 

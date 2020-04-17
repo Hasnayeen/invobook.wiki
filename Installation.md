@@ -242,7 +242,6 @@ $ php artisan storage:link
 $ php artisan migrate --seed
 $ php artisan passport:install
 $ npm install
-$ npm run prod
 ```
 
 4 Run Redis server

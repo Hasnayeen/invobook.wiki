@@ -203,7 +203,9 @@ P.S: Once application is setup, whenever you want to start the server (if it is 
 
 
 
-# Setup usual way (if you're not using docker)
+# Setup Manually (if you're not using docker)
+
+> It is recommended to use single file installer with docker.
 
 [Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork. ]
 

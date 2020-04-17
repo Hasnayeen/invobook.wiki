@@ -209,7 +209,7 @@ P.S: Once application is setup, whenever you want to start the server (if it is 
 
 [Fork the repo if you are outside collaborator https://github.com/iluminar/goodwork. ]
 
-1 Clone the project to your local pc
+#### Clone the project to your local pc
 
 ``` bash
 // using ssh
@@ -223,14 +223,14 @@ for outside collaborator
 $ git clone git@github.com:{yourusername}/goodwork.git
 ```
 
-2 Configure remotes:
+#### Configure remotes:
 
 ``` bash
 $ cd goodwork
 $ git remote add origin git@github.com:iluminar/goodwork.git
 ```
 
-3 Setup application
+#### Setup application
 
 ``` bash
 $ git checkout master # use dev branch for local development
@@ -244,7 +244,7 @@ $ php artisan passport:install
 $ npm install
 ```
 
-4 Run Redis server
+#### Run Redis server
 
 ``` bash
 // install redis on your machine
@@ -256,14 +256,14 @@ $ make
 $ redis-server
 ```
 
-5 Run Laravel Echo Server
+#### Run Laravel Echo Server
 
 ``` bash
 $ npm install -g laravel-echo-server
 $ laravel-echo-server start
 ```
 
-6 Run Queue worker
+#### Run Queue worker
 
 ``` bash
 $ php artisan queue:work redis --sleep=1 --tries=1

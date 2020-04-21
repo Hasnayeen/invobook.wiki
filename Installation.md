@@ -39,16 +39,16 @@ sudo chmod +x docker/echo-server.sh
 sudo chmod +x install.sh
 ```
 
-Then run installer file. For production environment
+Then run installer file.
 
 ```bash
 ./install.sh
 ```
 
-For local development
+You'll get a prompt. For production environment press y and for local development press n
 
 ```bash
-./install.sh local
+Install for production environment? (Y/n):
 ```
 
 > To stop server: `./cmd stop` & to start server `./cmd start`

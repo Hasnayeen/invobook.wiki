@@ -39,7 +39,7 @@ Goodwork is available in following languages -
 
 If you want to localized it in your own language then follow the below procedures.
 
-* Create a directory inside `resources/lang` using the language code your desired language.
+* Create a directory inside `resources/lang` using the language code of your desired language.
 
 * Copy all files from `resources/lang/en/` directory to your language directory.
 
@@ -55,3 +55,5 @@ return [
     // rest of the key
 ];
 ```
+
+* Add your language code to localization config (`config/locale.php`) under `lang` key

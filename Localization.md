@@ -31,3 +31,25 @@ Goodwork is available in following languages -
 - tr-TR : Turkish (Turkey),
 - vi-VN : Vietnamese,
 - zh-CN : Simplified Chinese,
+
+
+## Adding translation for new language
+
+If you want to localized it in your own language then follow the below procedures.
+
+* Create a directory inside `resources/lang` using the language code your desired language.
+
+* Copy all files from `resources/lang/en/` directory to your language directory.
+
+* Add translation for your language for each key in each file.
+
+```php
+<?php
+
+return [
+    'failed'   => '**********',  // write your translation in the values
+    'throttle' => '**** :****** ******.',
+
+    // rest of the key
+];
+```

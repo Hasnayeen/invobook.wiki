@@ -16,6 +16,11 @@
 * [Shortcuts for running command in Docker](https://github.com/iluminar/goodwork/wiki/Installation#shortcuts-for-running-command)
 * [Setup usual way (if you're not using docker)](https://github.com/iluminar/goodwork/wiki/Installation#setup-usual-way-if-youre-not-using-docker)
 
+### [Localization](https://github.com/iluminar/goodwork/wiki/Localization)
+* [Available Language](https://github.com/iluminar/goodwork/wiki/Localization#available-language)
+* [Adding translation for new language](https://github.com/iluminar/goodwork/wiki/Localization#adding-translation-for-new-language)
+
+
 ### [Overview](https://github.com/iluminar/goodwork/wiki/Overview)
 * [Section](https://github.com/iluminar/goodwork/wiki/Overview#section)
 * [Sub-section](https://github.com/iluminar/goodwork/wiki/Overview#sub-section)

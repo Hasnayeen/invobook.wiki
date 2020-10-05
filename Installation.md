@@ -35,7 +35,6 @@ Set app port, db credentials and mail driver credentials in `.env` file. Also pr
 Set permission
 
 ```bash
-sudo chmod +x docker/echo-server.sh
 sudo chmod +x install.sh
 ```
 
@@ -103,7 +102,6 @@ cp .env.example .env
 
 `REDIS_HOST=redis` (Value should be `redis`)
 
-`TRAVIS=false` (Value should be `false`)
 
 4. Build php image
 
@@ -133,11 +131,6 @@ cp .env.example .env
 
 ```
 ./cmd art migrate --seed
-```
-
-
-```
-./cmd npm install
 ```
 
 Visit `localhost:port` in your browser to visit the app
@@ -176,18 +169,6 @@ P.S: Once application is setup, whenever you want to start the server (if it is 
 
 ```
 ./cmd test "your command"
-```
-
-* To run a npm command
-
-```
-./cmd npm "your command"
-```
-
-* To run a yarn command
-
-```
-./cmd yarn "your command"
 ```
 
 * To run a mysql command
@@ -256,11 +237,10 @@ $ make
 $ redis-server
 ```
 
-#### Run Laravel Echo Server
+#### Run Laravel Websocket Server
 
 ``` bash
-$ npm install -g laravel-echo-server
-$ laravel-echo-server start
+$ php artisan websocket:serve
 ```
 
 #### Run Queue worker

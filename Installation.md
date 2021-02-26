@@ -13,7 +13,9 @@
 
 ```
 // using ssh
-git clone git@github.com:iluminar/goodwork.git
+git clone -b {version} git@github.com:iluminar/goodwork.git
+// replace {version} with a version number, e.g: git clone -b v0.12 git@github.com:iluminar/goodwork.git
+
 // or you can use https
 git clone https://github.com/iluminar/goodwork.git
 
@@ -73,9 +75,12 @@ Change the credentials from user account page after login
 
 ```
 // using ssh
-git clone git@github.com:iluminar/goodwork.git
+git clone -b {version} git@github.com:iluminar/goodwork.git
+// replace {version} with a version number, e.g: git clone -b v0.12 git@github.com:iluminar/goodwork.git
+
 // or you can use https
-git clone https://github.com/iluminar/goodwork.git
+git clone -b {version} https://github.com/iluminar/goodwork.git
+// replace {version} with a version number, e.g: git clone -b v0.12 https://github.com/iluminar/goodwork.git
 
 cd goodwork
 ```
@@ -194,14 +199,17 @@ P.S: Once application is setup, whenever you want to start the server (if it is 
 
 ``` bash
 // using ssh
-git clone git@github.com:iluminar/goodwork.git
+git clone -b {version} git@github.com:iluminar/goodwork.git
+// replace {version} with a version number, e.g: git clone -b v0.12 git@github.com:iluminar/goodwork.git
+
 // or you can use https
-git clone https://github.com/iluminar/goodwork.git
+git clone -b {version} https://github.com/iluminar/goodwork.git
+// replace {version} with a version number, e.g: git clone -b v0.12 https://github.com/iluminar/goodwork.git
 ```
 for outside collaborator
 
 ``` bash
-$ git clone git@github.com:{yourusername}/goodwork.git
+$ git clone -b {version} git@github.com:{yourusername}/goodwork.git
 ```
 
 #### Configure remotes:
